@@ -76,30 +76,35 @@ gantt
     Wrap-up + Materials                 :s5, 01:50, 10m
 ```
 
-### Session Breakdown:
+### Session Breakdown
 
 **Session 1 (20 min):** Concept - Spec-Driven Development
+
 - Problems with traditional workflow
 - What is spec-driven development
 - Introduction to Google Antigravity
 
 **Session 2 (30 min):** Live Demo - E-commerce Complete Flow
+
 - User journey mapping (Luna Luxe - Luxury Skincare)
 - Writing specs for 3 connected pages
 - Generating mockups live
 - Connecting the flow
 
 **Session 3 (40 min):** Hands-On Workshop
+
 - Participants create their own landing page
 - Step-by-step guidance
 - Real-time support
 
 **Session 4 (20 min):** Showcase + Q&A
+
 - Participants share their work
 - Feedback and tips
 - Questions & answers
 
 **Session 5 (10 min):** Wrap-up
+
 - Key takeaways
 - Next steps
 - Materials distribution
@@ -108,7 +113,7 @@ gantt
 
 ## 🚀 Quick Start Guide
 
-### For Workshop Organizers:
+### For Workshop Organizers
 
 1. **2 Weeks Before:**
    - Set up registration
@@ -132,7 +137,7 @@ gantt
 
 **Detailed checklist:** See [checklists/pre-workshop-checklist.md](checklists/pre-workshop-checklist.md)
 
-### For Participants:
+### For Participants
 
 1. **Before Workshop:**
    - [ ] Sign up for Google Antigravity account
@@ -156,7 +161,7 @@ gantt
 
 ## 📖 Documentation
 
-### Main Documents:
+### Main Documents
 
 1. **[workshop-guide.md](workshop-guide.md)** - Complete workshop structure
    - Full session details
@@ -198,23 +203,26 @@ gantt
 
 ## 🎨 Example Projects
 
-### Complete E-commerce Flow:
+### Complete E-commerce Flow
 
 The workshop uses a cohesive luxury skincare brand **"Luna Luxe"** across all examples:
 
 #### 1. Landing Page
+
 ```
 Hero Section → Featured Products → Brand Story → CTA → Footer
 Premium aesthetic, elegant typography, luxury gold color scheme
 ```
 
 #### 2. Product Detail Page
+
 ```
 Product Gallery → Details & Specs → Add to Cart → Reviews → Related Products
 Full e-commerce functionality, trust badges, social proof
 ```
 
 #### 3. Admin Dashboard
+
 ```
 KPI Cards → Sales Charts → Recent Orders Table → Quick Actions
 Data visualization, order management, analytics
@@ -238,13 +246,13 @@ graph LR
     F --> C
     E -->|Yes| G[Deploy]
 
-    style A fill:#e3f2fd,stroke:#333,stroke-width:2px
-    style B fill:#fff9c4,stroke:#333,stroke-width:2px
-    style C fill:#f3e5f5,stroke:#333,stroke-width:2px
-    style G fill:#e8f5e9,stroke:#333,stroke-width:2px
+    style A fill:#0d6efd,stroke:#fff,stroke-width:2px,color:#fff
+    style B fill:#ffc107,stroke:#333,stroke-width:2px,color:#000
+    style C fill:#6f42c1,stroke:#fff,stroke-width:2px,color:#fff
+    style G fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
-### Benefits:
+### Benefits
 
 - ⚡ **70-80% Time Savings** - No manual pixel-pushing
 - 🎯 **Production-Ready Output** - Actual working code
@@ -256,20 +264,23 @@ graph LR
 
 ## 🛠️ Technical Requirements
 
-### For Participants:
+### For Participants
 
 **Hardware:**
+
 - Computer/Laptop (Mac or PC)
 - 8GB+ RAM recommended
 - 13" or larger screen preferred
 - Stable internet (10+ Mbps)
 
 **Software:**
+
 - Modern browser (Chrome recommended)
 - Google Antigravity account (required)
 - Webinar platform access
 
 **Skills:**
+
 - Basic understanding of UX/UI design
 - Familiarity with design tools (Figma experience helpful)
 - No coding required!
@@ -306,19 +317,21 @@ After completing this workshop, participants can:
 
 ## 🌟 What Makes This Workshop Different
 
-### Traditional Design Workflow:
+### Traditional Design Workflow
+
 ```
 Design (4-8 hrs) → Handoff → Dev Build → Revisions → Present → Deploy
 ⏱️ Total: Days to Weeks
 ```
 
-### Spec-Driven Workflow:
+### Spec-Driven Workflow
+
 ```
 User Journey (30 min) → Write Spec (30 min) → Generate (5 min) → Present → Deploy
 ⏱️ Total: Hours
 ```
 
-### Key Advantages:
+### Key Advantages
 
 - **No Figma Required** - Pure spec-driven approach
 - **Actual Working UI** - Not just static mockups
@@ -330,7 +343,7 @@ User Journey (30 min) → Write Spec (30 min) → Generate (5 min) → Present �
 
 ## 📚 Additional Resources
 
-### Included in Workshop Package:
+### Included in Workshop Package
 
 - ✅ Full workshop recording (2 hours)
 - ✅ Presentation slides (PDF)
@@ -341,12 +354,12 @@ User Journey (30 min) → Write Spec (30 min) → Generate (5 min) → Present �
 - ✅ Alumni community access
 - ✅ 20% discount on Antigravity Pro
 
-### External Resources:
+### External Resources
 
-- Google Antigravity: https://antigravity.google.com
-- Documentation: https://docs.antigravity.google.com
-- Community Forum: https://forum.antigravity.google.com
-- Tutorial Videos: https://youtube.com/antigravity
+- Google Antigravity: <https://antigravity.google.com>
+- Documentation: <https://docs.antigravity.google.com>
+- Community Forum: <https://forum.antigravity.google.com>
+- Tutorial Videos: <https://youtube.com/antigravity>
 
 ---
 
@@ -355,15 +368,18 @@ User Journey (30 min) → Write Spec (30 min) → Generate (5 min) → Present �
 Workshop participants can pursue certification:
 
 **Basic Certification:**
+
 - Complete 5 projects
 - Pass basic exam
 
 **Advanced Certification:**
+
 - Complete 15 projects
 - Build design system
 - Pass advanced exam
 
 **Expert Certification:**
+
 - Complete 30+ projects
 - Contribute to community
 - Teach others
@@ -374,20 +390,22 @@ Workshop participants can pursue certification:
 
 ## 💬 Community & Support
 
-### Get Help:
+### Get Help
 
 **During Workshop:**
+
 - 💬 Chat questions
 - 🙋 Live Q&A
 - 📺 Screen sharing support
 
 **After Workshop:**
-- 📧 Email: workshop@example.com
+
+- 📧 Email: <workshop@example.com>
 - 💬 Forum: forum.antigravity.com
 - 💬 Discord: discord.gg/antigravity
 - 📖 Docs: docs.antigravity.google.com
 
-### Stay Connected:
+### Stay Connected
 
 - Newsletter: Weekly tips & updates
 - Blog: Case studies & tutorials
@@ -398,18 +416,21 @@ Workshop participants can pursue certification:
 
 ## 🚀 Next Steps
 
-### Immediate (After Workshop):
+### Immediate (After Workshop)
+
 1. Download all materials
 2. Save recording link
 3. Join community
 4. Practice with templates
 
-### Week 1:
+### Week 1
+
 1. Recreate 3 workshop examples
 2. Build your own landing page
 3. Share your work
 
-### Week 2-4:
+### Week 2-4
+
 1. Apply to real project
 2. Explore advanced features
 3. Help others learn
@@ -424,12 +445,14 @@ Workshop participants can pursue certification:
 This workshop material is provided for educational purposes.
 
 **Permitted Use:**
+
 - ✅ Teaching workshops
 - ✅ Internal team training
 - ✅ Educational purposes
 - ✅ Sharing with attribution
 
 **Please Attribute:**
+
 ```
 "Spec-Driven UX/UI with Google Antigravity"
 Workshop Materials by [Your Organization]
@@ -450,19 +473,20 @@ Workshop Materials by [Your Organization]
 ## 📞 Contact
 
 **Questions about the workshop?**
-📧 workshop@example.com
+📧 <workshop@example.com>
 
 **Technical support?**
-📧 support@antigravity.com
+📧 <support@antigravity.com>
 
 **Want to host this workshop?**
-📧 partnerships@example.com
+📧 <partnerships@example.com>
 
 ---
 
 ## 📅 Version History
 
 **Version 1.0** (2026-02-06)
+
 - Initial release
 - Complete 2-hour workshop
 - E-commerce example project
@@ -477,4 +501,3 @@ Workshop Materials by [Your Organization]
 ---
 
 *"The future of design is spec-driven. Start your journey today."*
-

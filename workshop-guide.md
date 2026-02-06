@@ -11,6 +11,7 @@
 **กลุ่มเป้าหมาย:** UX/UI Designers ที่ใช้ Figma และต้องการเรียนรู้ spec-driven development
 
 **เป้าหมาย:**
+
 - เข้าใจ concept และ workflow ของ spec-driven development
 - สามารถสร้าง premium mockup ด้วย Google Antigravity
 - ได้ลองทำ hands-on จริงและนำไปใช้ต่อได้ทันที
@@ -54,9 +55,9 @@ graph LR
     A[Landing Page<br/>Homepage + Product Listing] --> B[Product Detail Page<br/>Product Info + Add to Cart]
     B --> C[Admin Dashboard<br/>Manage Products + Orders]
 
-    style A fill:#f9d5e5,stroke:#333,stroke-width:2px
-    style B fill:#eeac99,stroke:#333,stroke-width:2px
-    style C fill:#c7ceea,stroke:#333,stroke-width:2px
+    style A fill:#d63384,stroke:#fff,stroke-width:2px,color:#fff
+    style B fill:#e85d04,stroke:#fff,stroke-width:2px,color:#fff
+    style C fill:#5e60ce,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 ---
@@ -64,6 +65,7 @@ graph LR
 ## 📚 Session 1: Concept - Spec-Driven Development (20 นาที)
 
 ### 🎯 เป้าหมาย
+
 ให้ผู้เข้าอบรมเข้าใจปัญหาของ traditional workflow และ concept ของ spec-driven development
 
 ### 📖 เนื้อหา
@@ -82,12 +84,13 @@ graph TD
     G -->|No| E
     G -->|Yes| H[Deploy]
 
-    style A fill:#ffcccc,stroke:#333,stroke-width:2px
-    style E fill:#ffcccc,stroke:#333,stroke-width:2px
-    style H fill:#ccffcc,stroke:#333,stroke-width:2px
+    style A fill:#dc3545,stroke:#fff,stroke-width:2px,color:#fff
+    style E fill:#dc3545,stroke:#fff,stroke-width:2px,color:#fff
+    style H fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 **ปัญหาหลัก:**
+
 - ⏰ **เสียเวลา:** Design → Dev → Revise loop ซ้ำๆ
 - 🔄 **Maintenance:** ต้อง maintain Figma files + component library
 - 👀 **Visualization:** Static mockup ทำให้ลูกค้านึกภาพไม่ออก
@@ -96,6 +99,7 @@ graph TD
 #### 2. Spec-Driven Development คืออะไร (7 นาที)
 
 **Spec = Specification**
+
 - เอกสารที่กำหนดรายละเอียดทุกอย่าง: layout, components, data, behavior, styling
 
 **Workflow ใหม่:**
@@ -110,13 +114,14 @@ graph LR
     F --> C
     E -->|Yes| G[Deploy]
 
-    style A fill:#e3f2fd,stroke:#333,stroke-width:2px
-    style B fill:#fff3e0,stroke:#333,stroke-width:2px
-    style C fill:#f3e5f5,stroke:#333,stroke-width:2px
-    style G fill:#e8f5e9,stroke:#333,stroke-width:2px
+    style A fill:#0d6efd,stroke:#fff,stroke-width:2px,color:#fff
+    style B fill:#fd7e14,stroke:#fff,stroke-width:2px,color:#fff
+    style C fill:#6f42c1,stroke:#fff,stroke-width:2px,color:#fff
+    style G fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 **ประโยชน์:**
+
 - ⚡ **ประหยัดเวลา 70-80%** - ไม่ต้องวาดทีละ element
 - 🎯 **Mockup = Working UI** - ไม่ใช่แค่รูปภาพ เป็น actual interactive UI
 - 🔄 **แก้ไขง่าย** - แก้ spec → regenerate ทันที
@@ -126,6 +131,7 @@ graph LR
 #### 3. Google Antigravity คืออะไร (8 นาที)
 
 **คุณสมบัติ:**
+
 - 🤖 **AI-Powered** - อ่าน spec แล้วสร้าง production-ready mockup
 - 🎨 **Design Intelligence** - เข้าใจ design principles + best practices
 - 💻 **Code Output** - สร้าง actual code พร้อม interactive mockup
@@ -147,6 +153,7 @@ graph LR
 ## 🎬 Session 2: Live Demo - E-commerce Complete (30 นาที)
 
 ### 🎯 เป้าหมาย
+
 แสดง end-to-end workflow จาก user journey → spec → 3 mockups ที่เชื่อมต่อกัน
 
 ### 📖 Demo Flow
@@ -164,10 +171,10 @@ graph TD
     E --> F[Interactive Preview]
     F --> G[Present to Client]
 
-    style A fill:#e1f5dd,stroke:#333,stroke-width:2px
-    style C fill:#fff9c4,stroke:#333,stroke-width:2px
-    style E fill:#f3e5f5,stroke:#333,stroke-width:2px
-    style G fill:#c8e6c9,stroke:#333,stroke-width:2px
+    style A fill:#20c997,stroke:#fff,stroke-width:2px,color:#fff
+    style C fill:#ffc107,stroke:#333,stroke-width:2px,color:#000
+    style E fill:#6f42c1,stroke:#fff,stroke-width:2px,color:#fff
+    style G fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 ### Part 1: User Journey Mapping (5 นาที)
@@ -232,6 +239,7 @@ sections:
 ### Part 3: Generate Mockups (10 นาที)
 
 **Live Demo:**
+
 1. ⚡ Antigravity อ่าน spec → สร้าง Landing Page (2 นาที)
 2. ⚡ สร้าง Product Detail Page (2 นาที)
 3. ⚡ สร้าง Admin Dashboard (2 นาที)
@@ -291,6 +299,7 @@ sections:
 ### Part 4: Review & Iterate (5 นาที)
 
 **แสดงการแก้ไข:**
+
 - เปลี่ยนสี theme → update spec → regenerate ทันที
 - เพิ่ม feature ใหม่ → update spec → ได้ mockup ใหม่
 - Responsive check → ดู mobile/tablet/desktop พร้อมกัน
@@ -300,11 +309,13 @@ sections:
 ## 🛠️ Session 3: Hands-On Workshop (40 นาที)
 
 ### 🎯 เป้าหมาย
+
 ผู้เข้าอบรมลองสร้าง mockup ด้วย Antigravity ด้วยตัวเอง
 
 ### 📝 Exercise: สร้าง Landing Page
 
 **Preparation (Before Workshop):**
+
 - ✅ สมัคร Google Antigravity account
 - ✅ Login พร้อมใช้งาน
 
@@ -317,13 +328,14 @@ graph TD
     C --> D[Step 4: Generate<br/>5 min]
     D --> E[Step 5: Customize<br/>5 min]
 
-    style A fill:#e3f2fd,stroke:#333,stroke-width:2px
-    style C fill:#fff9c4,stroke:#333,stroke-width:2px
-    style D fill:#f3e5f5,stroke:#333,stroke-width:2px
-    style E fill:#c8e6c9,stroke:#333,stroke-width:2px
+    style A fill:#0d6efd,stroke:#fff,stroke-width:2px,color:#fff
+    style C fill:#ffc107,stroke:#333,stroke-width:2px,color:#000
+    style D fill:#6f42c1,stroke:#fff,stroke-width:2px,color:#fff
+    style E fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 #### Step 1: Setup (5 นาที)
+
 - เปิด Antigravity
 - สร้าง New Project: "My First Landing Page"
 - เลือก template: "Blank Canvas"
@@ -375,6 +387,7 @@ sections:
 ```
 
 **Live Support:**
+
 - Screen share examples
 - Answer questions in chat
 - Provide pre-filled examples
@@ -382,6 +395,7 @@ sections:
 #### Step 4: Generate Mockup (5 นาที)
 
 **Exercise:**
+
 1. คัดลอก spec ที่เขียน
 2. วาง ใน Antigravity
 3. กด "Generate"
@@ -391,6 +405,7 @@ sections:
 #### Step 5: Customize (5 นาที)
 
 **Exercise:** ทดลองแก้ไข
+
 - เปลี่ยนสี theme
 - เปลี่ยน heading text
 - เพิ่ม/ลด sections
@@ -399,11 +414,13 @@ sections:
 ### Support & Help (10 นาที)
 
 **Real-time Support:**
+
 - Monitor chat questions
 - Share screen เพื่อช่วยแก้ปัญหา
 - แสดง common mistakes และวิธีแก้
 
 **Common Issues:**
+
 ```
 Issue: Spec error / Won't generate
 Fix: ตรวจสอบ YAML syntax, ดู error message
@@ -431,13 +448,14 @@ graph LR
     D --> E[Participant 3<br/>Share Mockup]
     E --> F[Wrap-up Insights]
 
-    style A fill:#e1f5dd,stroke:#333,stroke-width:2px
-    style C fill:#e1f5dd,stroke:#333,stroke-width:2px
-    style E fill:#e1f5dd,stroke:#333,stroke-width:2px
-    style F fill:#c8e6c9,stroke:#333,stroke-width:2px
+    style A fill:#20c997,stroke:#fff,stroke-width:2px,color:#fff
+    style C fill:#20c997,stroke:#fff,stroke-width:2px,color:#fff
+    style E fill:#20c997,stroke:#fff,stroke-width:2px,color:#fff
+    style F fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 **Format:**
+
 - 2 นาทีต่อคน
 - แสดง mockup ที่สร้าง
 - เล่าว่าเจออุปสรรคอะไร
@@ -486,8 +504,8 @@ graph TD
     C --> D[Join Community]
     D --> E[Share Your Work]
 
-    style A fill:#c8e6c9,stroke:#333,stroke-width:2px
-    style E fill:#fff9c4,stroke:#333,stroke-width:2px
+    style A fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
+    style E fill:#ffc107,stroke:#333,stroke-width:2px,color:#000
 ```
 
 ### Materials Distribution
@@ -548,18 +566,21 @@ graph TD
 ### Preparation Checklist
 
 **1 Week Before:**
+
 - [ ] Send reminder email with Antigravity signup link
 - [ ] Prepare all demo files
 - [ ] Test Antigravity account access
 - [ ] Create backup examples
 
 **1 Day Before:**
+
 - [ ] Test screen sharing setup
 - [ ] Prepare Q&A responses
 - [ ] Check all links in materials
 - [ ] Test internet connection
 
 **Day Of:**
+
 - [ ] Open all tabs needed
 - [ ] Test audio/video
 - [ ] Have backup internet ready
@@ -579,6 +600,7 @@ graph TD
 ### Engagement Tips
 
 **Keep Audience Engaged:**
+
 - 💬 Ask questions in chat every 10 minutes
 - 🎯 Use polls for quick feedback
 - 👀 Show live reactions to chat comments
@@ -592,6 +614,7 @@ graph TD
 ### For Participants
 
 **Learning Path:**
+
 ```
 Beginner → Intermediate → Advanced
    ↓            ↓            ↓
@@ -600,6 +623,7 @@ Landing     Websites      Applications
 ```
 
 **Recommended Practice:**
+
 1. Week 1: Recreate 3 examples provided
 2. Week 2: Build landing page for your portfolio
 3. Week 3: Build complete 3-page flow
@@ -608,6 +632,7 @@ Landing     Websites      Applications
 ### For Instructors
 
 **Best Practices:**
+
 - Always have backup demos ready
 - Use timer to stay on schedule
 - Record everything for feedback
@@ -621,11 +646,10 @@ Landing     Websites      Applications
 - 📖 Documentation: [Link to docs]
 - 💬 Community: [Link to forum]
 - 🎥 Tutorial Videos: [Link to videos]
-- 📧 Support: support@example.com
+- 📧 Support: <support@example.com>
 
 ---
 
 **Workshop Version:** 1.0
 **Last Updated:** 2026-02-06
 **Created by:** UX/UI Workshop Team
-

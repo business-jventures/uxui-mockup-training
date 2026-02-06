@@ -20,30 +20,33 @@ graph LR
     D --> E[Customize<br/>5 min]
     E --> F[Share<br/>10 min]
 
-    style A fill:#e3f2fd,stroke:#333,stroke-width:2px
-    style C fill:#fff9c4,stroke:#333,stroke-width:2px
-    style D fill:#f3e5f5,stroke:#333,stroke-width:2px
-    style F fill:#c8e6c9,stroke:#333,stroke-width:2px
+    style A fill:#0d6efd,stroke:#fff,stroke-width:2px,color:#fff
+    style C fill:#ffc107,stroke:#333,stroke-width:2px,color:#000
+    style D fill:#6f42c1,stroke:#fff,stroke-width:2px,color:#fff
+    style F fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 ---
 
 ## 🚀 Step 1: Setup (5 นาที)
 
-### What You'll Do:
+### What You'll Do
+
 1. Open Google Antigravity
 2. Create a new project
 3. Familiarize with the interface
 
-### Detailed Instructions:
+### Detailed Instructions
 
 #### 1.1 Open Antigravity
+
 ```
 🌐 Go to: https://antigravity.google.com
 🔐 Log in with your account
 ```
 
 #### 1.2 Create New Project
+
 ```
 1. Click "New Project" button
 2. Project Name: "My First Landing Page"
@@ -78,7 +81,8 @@ graph LR
 └─────────────────────────────────────────────────────────────┘
 ```
 
-#### ✅ Checkpoint:
+#### ✅ Checkpoint
+
 - [ ] Antigravity is open
 - [ ] New project created
 - [ ] You can see the Spec Editor
@@ -88,34 +92,39 @@ graph LR
 
 ## 🗺️ Step 2: Define User Journey (5 นาที)
 
-### What You'll Do:
+### What You'll Do
+
 Plan what your landing page should accomplish
 
-### Exercise:
+### Exercise
 
 Choose ONE of these options or create your own:
 
 #### Option A: Premium Product Landing Page
+
 - **Product:** Luxury Watch Collection
 - **Target User:** High-income professionals, 30-50 years old
 - **Goal:** Get users to browse collection and book showroom appointment
 
 #### Option B: Service Landing Page
+
 - **Service:** Boutique Fitness Studio
 - **Target User:** Health-conscious professionals, 25-45 years old
 - **Goal:** Get users to sign up for free trial class
 
 #### Option C: SaaS Product Landing Page
+
 - **Product:** Project Management Tool
 - **Target User:** Small business owners, remote teams
 - **Goal:** Get users to start free trial
 
 #### Option D: Your Own Idea
+
 - **Product/Service:** _________________
 - **Target User:** _________________
 - **Goal:** _________________
 
-### Fill Out This Worksheet:
+### Fill Out This Worksheet
 
 ```
 YOUR LANDING PAGE PLAN
@@ -151,7 +160,8 @@ SECTIONS NEEDED:
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ```
 
-#### ✅ Checkpoint:
+#### ✅ Checkpoint
+
 - [ ] You've chosen your product/service
 - [ ] You've written headline and tagline
 - [ ] You've identified 3 key features
@@ -161,7 +171,8 @@ SECTIONS NEEDED:
 
 ## ✍️ Step 3: Write Your Spec (10 นาที)
 
-### What You'll Do:
+### What You'll Do
+
 Transform your plan into a spec that Antigravity can understand
 
 ### 3.1 Start with This Template
@@ -246,9 +257,10 @@ sections:
 
 Now replace the placeholder text with YOUR content:
 
-#### Replace These:
+#### Replace These
+
 - [ ] **Colors** (lines 6-7): Use your brand colors
-  - Find colors at: https://coolors.co
+  - Find colors at: <https://coolors.co>
 - [ ] **Fonts** (lines 11-12): Choose fonts that match your brand
 - [ ] **Headline** (line 23): Your main headline from Step 2
 - [ ] **Subheading** (line 26): Your tagline from Step 2
@@ -258,33 +270,38 @@ Now replace the placeholder text with YOUR content:
 
 ### 3.3 Choose Your Colors
 
-#### Quick Color Palettes:
+#### Quick Color Palettes
 
 **Luxury/Premium:**
+
 ```yaml
 primary: "#d4af7a"     # Gold
 secondary: "#2c2c2c"   # Dark
 ```
 
 **Tech/Modern:**
+
 ```yaml
 primary: "#4f46e5"     # Indigo
 secondary: "#06b6d4"   # Cyan
 ```
 
 **Health/Wellness:**
+
 ```yaml
 primary: "#10b981"     # Green
 secondary: "#8b5cf6"   # Purple
 ```
 
 **Creative/Bold:**
+
 ```yaml
 primary: "#ec4899"     # Pink
 secondary: "#f59e0b"   # Amber
 ```
 
-#### ✅ Checkpoint:
+#### ✅ Checkpoint
+
 - [ ] Template copied into Spec Editor
 - [ ] All placeholder text replaced
 - [ ] Colors chosen
@@ -295,7 +312,8 @@ secondary: "#f59e0b"   # Amber
 
 ## 🎨 Step 4: Generate Mockup (5 นาที)
 
-### What You'll Do:
+### What You'll Do
+
 Let Antigravity create your mockup from the spec
 
 ### 4.1 Generate
@@ -326,6 +344,7 @@ WHAT TO CHECK:
 ### 4.3 Common Issues
 
 #### Issue 1: YAML Syntax Error
+
 ```
 Error: "Invalid YAML syntax at line X"
 
@@ -336,6 +355,7 @@ Fix:
 ```
 
 #### Issue 2: Colors Not Showing
+
 ```
 Error: Colors look default/wrong
 
@@ -346,6 +366,7 @@ Fix:
 ```
 
 #### Issue 3: Content Not Appearing
+
 ```
 Error: Section is empty
 
@@ -355,7 +376,8 @@ Fix:
 - Verify proper indentation
 ```
 
-#### ✅ Checkpoint:
+#### ✅ Checkpoint
+
 - [ ] Mockup generated successfully
 - [ ] No error messages
 - [ ] Layout looks good
@@ -365,12 +387,14 @@ Fix:
 
 ## 🔧 Step 5: Customize & Iterate (5 นาที)
 
-### What You'll Do:
+### What You'll Do
+
 Make quick tweaks to perfect your design
 
 ### 5.1 Try These Modifications
 
 #### Experiment 1: Change Colors
+
 ```yaml
 # Try a different color scheme
 theme:
@@ -378,9 +402,11 @@ theme:
     primary: "#______"    # Pick a new color
     secondary: "#______"  # Pick complementary color
 ```
+
 **Then:** Click "Generate" again
 
 #### Experiment 2: Adjust Layout
+
 ```yaml
 # Change features layout from 3 columns to 4
 - features:
@@ -390,6 +416,7 @@ theme:
 ```
 
 #### Experiment 3: Modify Hero
+
 ```yaml
 # Make hero image-based instead of gradient
 - hero:
@@ -409,25 +436,29 @@ graph LR
     D -->|No| A
     D -->|Yes| E[Done!]
 
-    style A fill:#fff9c4,stroke:#333,stroke-width:2px
-    style E fill:#c8e6c9,stroke:#333,stroke-width:2px
+    style A fill:#ffc107,stroke:#333,stroke-width:2px,color:#000
+    style E fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 ### 5.3 Pro Tips
 
 💡 **Tip 1:** Make small changes one at a time
+
 - Don't change everything at once
 - Easier to see what works
 
 💡 **Tip 2:** Save versions
+
 - Duplicate project before big changes
 - Keep backup of working specs
 
 💡 **Tip 3:** Preview on Different Devices
+
 - Click device icons (mobile, tablet, desktop)
 - Ensure responsive design works
 
-#### ✅ Checkpoint:
+#### ✅ Checkpoint
+
 - [ ] Made at least 1 modification
 - [ ] Regenerated mockup
 - [ ] Saw the changes applied
@@ -437,7 +468,8 @@ graph LR
 
 ## 🌟 Step 6: Share & Showcase (10 นาที)
 
-### What You'll Do:
+### What You'll Do
+
 Share your mockup with the workshop (optional)
 
 ### 6.1 Prepare to Share
@@ -483,24 +515,28 @@ OPTIONS:
 
 ---
 
-## 🎯 Exercise Complete!
+## 🎯 Exercise Complete
 
-### What You've Learned:
+### What You've Learned
 
 ✅ **Spec-Driven Development Workflow**
+
 - User Journey → Spec → Mockup
 
 ✅ **Writing Effective Specs**
+
 - YAML syntax
 - Section structure
 - Content organization
 
 ✅ **Using Antigravity**
+
 - Interface navigation
 - Generating mockups
 - Iterating on designs
 
 ✅ **Design Thinking**
+
 - Defining user goals
 - Choosing colors and fonts
 - Creating compelling CTAs
@@ -509,17 +545,20 @@ OPTIONS:
 
 ## 🚀 Next Steps
 
-### Immediate (Today):
+### Immediate (Today)
+
 - [ ] Save your mockup
 - [ ] Download the spec
 - [ ] Take notes on what you learned
 
-### This Week:
+### This Week
+
 - [ ] Try creating another page
 - [ ] Experiment with different layouts
 - [ ] Explore advanced features
 
-### This Month:
+### This Month
+
 - [ ] Apply to a real project
 - [ ] Build a complete 3-page flow
 - [ ] Share with your team
@@ -531,7 +570,9 @@ OPTIONS:
 If you finish early, try these:
 
 ### Challenge 1: Add More Sections
+
 Add a testimonials section:
+
 ```yaml
 - testimonials:
     title: "What Our Customers Say"
@@ -543,7 +584,9 @@ Add a testimonials section:
 ```
 
 ### Challenge 2: Animate Your CTA
+
 Make button more prominent:
+
 ```yaml
 cta:
   text: "Get Started Now"
@@ -553,7 +596,9 @@ cta:
 ```
 
 ### Challenge 3: Add Social Proof
+
 Include trust badges:
+
 ```yaml
 - trust-badges:
     items:
@@ -569,13 +614,15 @@ Include trust badges:
 
 ## 🆘 Need Help?
 
-### During Workshop:
+### During Workshop
+
 - 💬 **Ask in chat** - Instructor monitoring
 - 🙋 **Raise hand** - Live support
 - 📺 **Watch screen** - Follow along with demos
 
-### After Workshop:
-- 📧 **Email support** - support@example.com
+### After Workshop
+
+- 📧 **Email support** - <support@example.com>
 - 💬 **Community forum** - forum.antigravity.com
 - 📖 **Documentation** - docs.antigravity.com
 - 🎥 **Video tutorials** - youtube.com/antigravity

@@ -1,6 +1,6 @@
 # Post-Workshop Resources Guide
 
-## 🎉 Welcome to Your Learning Journey!
+## 🎉 Welcome to Your Learning Journey
 
 Congratulations on completing the "Spec-Driven UX/UI with Google Antigravity" workshop!
 
@@ -11,6 +11,7 @@ This guide contains everything you need to continue learning and applying what y
 ## 📦 What You Received
 
 ### 1. Workshop Recording
+
 - **Full 2-hour video** of the entire workshop
 - Available at: [Link will be sent via email]
 - Download or stream anytime
@@ -21,6 +22,7 @@ This guide contains everything you need to continue learning and applying what y
   - Q&A session
 
 ### 2. Presentation Slides
+
 - **PDF format** - easy to reference
 - Contains:
   - All diagrams and flowcharts
@@ -29,6 +31,7 @@ This guide contains everything you need to continue learning and applying what y
   - Tips and tricks
 
 ### 3. Templates
+
 - ✅ User Journey Template
 - ✅ Spec Template (with examples)
 - ✅ 3 Complete Example Projects:
@@ -37,18 +40,21 @@ This guide contains everything you need to continue learning and applying what y
   - Admin Dashboard
 
 ### 4. Checklists
+
 - ✅ Pre-workshop checklist
 - ✅ Spec-writing checklist
 - ✅ Review checklist
 - ✅ Launch checklist
 
 ### 5. Guides
+
 - ✅ Hands-on exercise guide
 - ✅ Step-by-step implementation guide
 - ✅ Troubleshooting guide
 - ✅ This resources guide
 
 ### 6. Additional Resources
+
 - Color palette tools
 - Typography pairing guide
 - Icon libraries list
@@ -80,11 +86,11 @@ graph TD
     E --> E2[Write case study]
     E --> E3[Help others learn]
 
-    style A fill:#c8e6c9,stroke:#333,stroke-width:2px
-    style B fill:#e3f2fd,stroke:#333,stroke-width:2px
-    style C fill:#fff9c4,stroke:#333,stroke-width:2px
-    style D fill:#f3e5f5,stroke:#333,stroke-width:2px
-    style E fill:#fce4ec,stroke:#333,stroke-width:2px
+    style A fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
+    style B fill:#0d6efd,stroke:#fff,stroke-width:2px,color:#fff
+    style C fill:#ffc107,stroke:#333,stroke-width:2px,color:#000
+    style D fill:#6f42c1,stroke:#fff,stroke-width:2px,color:#fff
+    style E fill:#d63384,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 ---
@@ -94,11 +100,13 @@ graph TD
 ### Week 1: Fundamentals & Practice
 
 **Goals:**
+
 - Solidify understanding of spec-driven development
 - Get comfortable with Antigravity interface
 - Practice writing clean specs
 
 **Action Items:**
+
 - [ ] **Day 1-2:** Re-watch workshop recording
   - Take detailed notes
   - Pause and follow along
@@ -118,6 +126,7 @@ graph TD
   - Iterate 3 times
 
 **Resources:**
+
 - Workshop examples in `/templates/spec-template.md`
 - User journey template
 - Hands-on exercise guide
@@ -127,11 +136,13 @@ graph TD
 ### Week 2: Real Project Application
 
 **Goals:**
+
 - Apply skills to actual project
 - Build multi-page flows
 - Practice iteration and refinement
 
 **Action Items:**
+
 - [ ] **Day 1:** Choose a real project
   - Client work (if available)
   - Personal portfolio
@@ -155,6 +166,7 @@ graph TD
   - Export for presentation
 
 **Resources:**
+
 - User Journey Template
 - Spec Template (complete examples)
 - Review checklist
@@ -164,11 +176,13 @@ graph TD
 ### Week 3: Advanced Techniques
 
 **Goals:**
+
 - Explore advanced Antigravity features
 - Add interactions and animations
 - Learn to integrate with external services
 
 **Action Items:**
+
 - [ ] **Animations & Transitions**
   - Add hover effects
   - Implement scroll animations
@@ -192,6 +206,7 @@ graph TD
   - Parallax effects
 
 **Resources:**
+
 - Antigravity Advanced Documentation
 - Interactive Examples Library
 - API Integration Guide
@@ -201,11 +216,13 @@ graph TD
 ### Week 4: Share & Scale
 
 **Goals:**
+
 - Share your knowledge
 - Build case studies
 - Establish workflow in your team
 
 **Action Items:**
+
 - [ ] **Document Your Work**
   - Write case study of project
   - Include before/after
@@ -228,6 +245,7 @@ graph TD
   - Learn from peers
 
 **Resources:**
+
 - Case Study Template
 - Presentation Template
 - Community Guidelines
@@ -283,6 +301,7 @@ Week 4: Complex Flows (7 types)
 **Pick 5 websites you think could be better**
 
 For each:
+
 1. Analyze what's wrong
 2. Define user journey improvements
 3. Write new spec
@@ -307,25 +326,29 @@ Track your progress!
 ### Official Documentation
 
 #### Google Antigravity
-- **Main Docs:** https://docs.antigravity.google.com
-- **API Reference:** https://docs.antigravity.google.com/api
-- **Tutorials:** https://learn.antigravity.google.com
-- **Examples Gallery:** https://examples.antigravity.google.com
+
+- **Main Docs:** <https://docs.antigravity.google.com>
+- **API Reference:** <https://docs.antigravity.google.com/api>
+- **Tutorials:** <https://learn.antigravity.google.com>
+- **Examples Gallery:** <https://examples.antigravity.google.com>
 
 #### YAML Syntax
-- **Learn YAML:** https://learnxinyminutes.com/docs/yaml/
-- **YAML Validator:** https://www.yamllint.com/
-- **YAML Reference:** https://yaml.org/spec/
+
+- **Learn YAML:** <https://learnxinyminutes.com/docs/yaml/>
+- **YAML Validator:** <https://www.yamllint.com/>
+- **YAML Reference:** <https://yaml.org/spec/>
 
 ### Video Tutorials
 
 **YouTube Channels:**
+
 - Antigravity Official
 - UX/UI Design Daily
 - Web Design Tutorials
 - Frontend Development
 
 **Recommended Playlists:**
+
 - "Spec-Driven Development Basics"
 - "Antigravity Advanced Techniques"
 - "UX/UI Best Practices 2026"
@@ -333,12 +356,14 @@ Track your progress!
 ### Communities
 
 **Forums & Discussion:**
+
 - 💬 Antigravity Community Forum
 - 💬 r/webdesign (Reddit)
 - 💬 Designer Hangout (Slack)
 - 💬 UX/UI Design Discord
 
 **Social Media:**
+
 - Twitter: #antigravity #specdriven
 - Instagram: @antigravity_designs
 - LinkedIn: Antigravity Users Group
@@ -346,6 +371,7 @@ Track your progress!
 ### Design Inspiration
 
 **Websites:**
+
 - Dribbble.com - Design inspiration
 - Behance.net - Portfolio showcase
 - Awwwards.com - Award-winning sites
@@ -355,30 +381,35 @@ Track your progress!
 ### Tools & Resources
 
 #### Color Palettes
+
 - **Coolors.co** - Generate color schemes
 - **Adobe Color** - Color wheel
 - **Paletton** - Color scheme designer
 - **Color Hunt** - Curated palettes
 
 #### Typography
+
 - **Google Fonts** - Free font library
 - **Font Pair** - Font combinations
 - **Type Scale** - Typography calculator
 - **Fontjoy** - Font pairing generator
 
 #### Icons
+
 - **Heroicons** - Beautiful hand-crafted SVG icons
 - **Feather Icons** - Simply beautiful open source icons
 - **Font Awesome** - Icon library
 - **Iconscout** - High-quality icon packs
 
 #### Images
+
 - **Unsplash** - Free high-quality photos
 - **Pexels** - Free stock photos & videos
 - **Pixabay** - Free images
 - **Generated Photos** - AI-generated faces
 
 #### Illustrations
+
 - **Undraw** - Open-source illustrations
 - **Storyset** - Customizable illustrations
 - **DrawKit** - Beautiful vector illustrations
@@ -452,6 +483,7 @@ Track your progress!
 ## 🎯 Project Ideas
 
 ### Beginner Projects
+
 1. **Personal Portfolio** - Showcase your work
 2. **Restaurant Menu** - Simple, elegant menu site
 3. **Event Landing Page** - Promote an event
@@ -459,6 +491,7 @@ Track your progress!
 5. **Coming Soon Page** - Launch teaser
 
 ### Intermediate Projects
+
 1. **E-commerce Store** - Multi-page shop
 2. **SaaS Product Site** - Features + pricing
 3. **Blog/Magazine** - Content-heavy site
@@ -466,6 +499,7 @@ Track your progress!
 5. **Course Platform** - Educational content
 
 ### Advanced Projects
+
 1. **Marketplace** - Multi-vendor platform
 2. **Social Network** - User profiles + feeds
 3. **Admin Dashboard** - Complex data visualization
@@ -496,19 +530,21 @@ graph TD
     D --> D3[Teach others]
     D --> D4[Pass expert exam]
 
-    style A fill:#c8e6c9,stroke:#333,stroke-width:2px
-    style B fill:#e3f2fd,stroke:#333,stroke-width:2px
-    style C fill:#fff9c4,stroke:#333,stroke-width:2px
-    style D fill:#fce4ec,stroke:#333,stroke-width:2px
+    style A fill:#198754,stroke:#fff,stroke-width:2px,color:#fff
+    style B fill:#0d6efd,stroke:#fff,stroke-width:2px,color:#fff
+    style C fill:#ffc107,stroke:#333,stroke-width:2px,color:#000
+    style D fill:#d63384,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 **How to Get Certified:**
+
 1. Complete required projects
 2. Submit portfolio
 3. Pass certification exam
 4. Get verified badge
 
 **Benefits:**
+
 - Recognition in community
 - Priority support
 - Early access to features
@@ -574,16 +610,19 @@ _______________________________________________
 ### Support Channels
 
 **Priority 1 - Urgent (within 24 hours):**
-- 📧 Email: support@antigravity.com
+
+- 📧 Email: <support@antigravity.com>
 - 💬 Live Chat: Available 9am-5pm EST
 - 📞 Phone: +1-XXX-XXX-XXXX
 
 **Priority 2 - Questions (within 48 hours):**
+
 - 💬 Community Forum: forum.antigravity.com
 - 💬 Discord: discord.gg/antigravity
-- 📧 Workshop Support: workshop@example.com
+- 📧 Workshop Support: <workshop@example.com>
 
 **Priority 3 - Learning (anytime):**
+
 - 📖 Documentation: docs.antigravity.com
 - 🎥 Video Tutorials: youtube.com/antigravity
 - 📝 Blog: blog.antigravity.com
@@ -637,7 +676,7 @@ Use code: `WORKSHOP2026` at checkout
 **May 2026:** "E-commerce Masterclass"
 **June 2026:** "Mobile App Design Workshop"
 
-**Register:** https://workshops.antigravity.com
+**Register:** <https://workshops.antigravity.com>
 
 ### Community Events
 
@@ -667,16 +706,19 @@ Before you go, make sure you:
 We'd love to see what you create!
 
 **Share on Social Media:**
+
 - Tag @antigravity
 - Use #SpecDrivenDesign
 - Use #AntigravityWorkshop
 
 **Write a Review:**
+
 - Workshop feedback form
 - Google review
 - Social media testimonial
 
 **Help Others:**
+
 - Answer questions in forum
 - Share your projects
 - Mentor beginners
@@ -692,11 +734,12 @@ We'd love to see what you create!
 
 ---
 
-## 🙏 Thank You!
+## 🙏 Thank You
 
 Thank you for attending the workshop and being part of this journey!
 
 Remember:
+
 - **Start small** - Don't try to do everything at once
 - **Practice consistently** - Build something every day
 - **Ask for help** - Community is here to support
@@ -708,7 +751,7 @@ Remember:
 ---
 
 **Questions? Feedback?**
-📧 workshop@example.com
+📧 <workshop@example.com>
 💬 Community Forum: forum.antigravity.com
 
 **Resources Updated:** 2026-02-06
